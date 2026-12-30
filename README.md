@@ -14,18 +14,6 @@ I'm passionate about transforming complex data into
 actionable insights, building intelligent solutions, 
 and automating business processes.
 
-### Areas of Expertise
-
-- Data Analytics & Business Intelligence
-- Data Engineering & Database Management
-- Machine Learning & Artificial Intelligence
-- Business Analysis & Process Optimization
-
-### Technologies
-
-`Python` `SQL` `Power BI` `Excel` `R` `Tableau`
-`DAX` `Power Query` `Git` `Django` `Streamlit`
-
 ### Let's Connect
 
 - Portfolio: [www.sasmika.me](https://www.sasmika.me)
