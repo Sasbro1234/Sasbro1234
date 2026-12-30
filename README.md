@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Sasbro1234/Sasbro1234** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Sasmika 👋
 
-Here are some ideas to get you started:
+**Data & Research Analyst Intern | Business Analytics Undergraduate**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a final-year Business Analytics undergraduate at the 
+University of Moratuwa with hands-on industry experience 
+in Business Intelligence, Data Analytics and Data Engineering.
+
+I'm passionate about transforming complex data into 
+actionable insights, building intelligent solutions, 
+and automating business processes.
+
+### Areas of Expertise
+
+- Data Analytics & Business Intelligence
+- Data Engineering & Database Management
+- Machine Learning & Artificial Intelligence
+- Business Analysis & Process Optimization
+
+### Technologies
+
+`Python` `SQL` `Power BI` `Excel` `R` `Tableau`
+`DAX` `Power Query` `Git` `Django` `Streamlit`
+
+### Let's Connect
+
+- Portfolio: [www.sasmika.me](https://www.sasmika.me)
+- LinkedIn: [Sasmika Wickramarathna](https://www.linkedin.com/in/sasmika-wickramarathna)
