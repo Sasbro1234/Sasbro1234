@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.png" alt="Sasmika" width="100%">
+</p>
 
 # Hey, I'm Sasmika 👋
 
